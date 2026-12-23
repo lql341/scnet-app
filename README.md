@@ -239,6 +239,6 @@ integrity, private records and job confirmation, plus a real scnet-hpc offline
 submit preview without credentials. Earlier v0.1 read-only doctor/resource-summary
 access succeeded. No compute allocation or application adaptation was performed
 for this release. CI runs Ubuntu Python
-3.8/3.12 and Windows Python 3.12; inspect its result for the current revision.
+3.12 and Windows Python 3.12; inspect its result for the current revision.
 
 MITNC-1.0 for the scaffold. Upstream applications/models/data retain their own licenses.

@@ -169,7 +169,7 @@ python3 scripts/validate_repo.py
 
 当前验证包含预算、绑定、产物/检查器完整性、私有记录及作业核对的回归测试，
 以及真实 scnet-hpc 无凭证离线预览。v0.1 曾完成只读 doctor/resource-summary 接入。
-本版本未申请计算资源或完成实际应用适配。CI 覆盖 Ubuntu Python 3.8/3.12 和
+本版本未申请计算资源或完成实际应用适配。CI 覆盖 Ubuntu Python 3.12 和
 Windows Python 3.12，具体结果以当前提交检查为准。
 
 MITNC-1.0 仅覆盖脚手架，上游应用、模型和数据遵循各自许可证。
