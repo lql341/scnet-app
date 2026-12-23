@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: lql341/scnet-hpc
-          ref: a2e6b79ccab37577b0a722eed2f38ec363f9a5ab
+          ref: 59c9fa3a6d1237b72dc0c508e9bac1fec38906b6
           path: _deps/scnet-hpc
           persist-credentials: false
       - name: Behavior and real CLI dry-run contract
