@@ -5,7 +5,7 @@ English | [中文](hygon-z100_CN.md)
 One integration target is **Hygon Z100 DCU**, distinct from a Hygon C86 CPU. Apply
 the shared [resource, scheduler and packaging requirements](cluster-integration.md)
 alongside these hardware/runtime checks. The
-[versioned SCNet cluster profile](https://github.com/lql341/scnet-hpc/blob/0111b222087fbfe2196ca8f205aa35357e542ec8/clusters/kseshell.conf)
+[versioned SCNet cluster profile](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/clusters/kseshell.conf)
 provides gfx906 and device-memory/topology hints. They are not live evidence or a
 promise about every Hygon chip. targets/ records that source without copying
 connection credentials/endpoints. Inspect the actual allocated node before using
@@ -53,8 +53,8 @@ A non-PyTorch scientific application needs its own runtime/kernel and domain che
 
 ## Sources and maintenance
 
-- [scnet-hpc Hygon guidance](https://github.com/lql341/scnet-hpc/blob/0111b222087fbfe2196ca8f205aa35357e542ec8/references/hygon-dcu-development.md)
-- [SCNet compatibility methodology](https://github.com/lql341/scnet-hpc/blob/0111b222087fbfe2196ca8f205aa35357e542ec8/references/software-compatibility.md)
+- [scnet-hpc Hygon guidance](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/references/hygon-dcu-development.md)
+- [SCNet compatibility methodology](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/references/software-compatibility.md)
 - [Hygon developer guide](https://developer.sourcefind.cn/developer-channel)
 - [DTK resources](https://developer.sourcefind.cn/dtk)
 
