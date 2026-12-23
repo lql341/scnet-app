@@ -4,7 +4,7 @@
 
 **海光（Hygon）Z100 DCU** 是一种集成目标，与海光 C86 CPU 分开。
 硬件和运行时检查须与[算力、调度及打包要求](cluster-integration_CN.md)共同执行。
-[固定版本超算互联网集群 profile](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/clusters/kseshell.conf)
+[固定版本超算互联网集群 profile](https://github.com/lql341/scnet-hpc/blob/59c9fa3a6d1237b72dc0c508e9bac1fec38906b6/clusters/kseshell.conf)
 提供 gfx906 及显存/拓扑提示，不是实时证据，也不能外推全部海光芯片。
 targets/ 只记来源，不复制连接凭证或接口。选择编译架构和依赖二进制前，检查实际分配节点。
 
@@ -38,8 +38,8 @@ kernel 和领域检查。
 
 ## 来源和维护
 
-- [scnet-hpc 海光指南](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/references/hygon-dcu-development.md)
-- [兼容性验证方法](https://github.com/lql341/scnet-hpc/blob/a2e6b79ccab37577b0a722eed2f38ec363f9a5ab/references/software-compatibility.md)
+- [scnet-hpc 海光指南](https://github.com/lql341/scnet-hpc/blob/59c9fa3a6d1237b72dc0c508e9bac1fec38906b6/references/hygon-dcu-development.md)
+- [兼容性验证方法](https://github.com/lql341/scnet-hpc/blob/59c9fa3a6d1237b72dc0c508e9bac1fec38906b6/references/software-compatibility.md)
 - [海光开发指南](https://developer.sourcefind.cn/developer-channel)
 - [DTK 资源](https://developer.sourcefind.cn/dtk)
 
