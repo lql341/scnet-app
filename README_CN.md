@@ -172,4 +172,4 @@ python3 scripts/validate_repo.py
 本版本未申请计算资源或完成实际应用适配。CI 覆盖 Ubuntu Python 3.8/3.12 和
 Windows Python 3.12，具体结果以当前提交检查为准。
 
-MIT 仅覆盖脚手架，上游应用、模型和数据遵循各自许可证。
+MITNC-1.0 仅覆盖脚手架，上游应用、模型和数据遵循各自许可证。

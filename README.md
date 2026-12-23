@@ -241,4 +241,4 @@ access succeeded. No compute allocation or application adaptation was performed
 for this release. CI runs Ubuntu Python
 3.8/3.12 and Windows Python 3.12; inspect its result for the current revision.
 
-MIT for the scaffold. Upstream applications/models/data retain their own licenses.
+MITNC-1.0 for the scaffold. Upstream applications/models/data retain their own licenses.
